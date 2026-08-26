@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome Back</title>
+  <title>Join Server</title>
   <style>
     * {
       box-sizing: border-box;
@@ -126,16 +126,16 @@
       <h1>Welcome Back Robbert Johnsen</h1>
 
       <p class="subtitle">
-        Click below to move on.
+        Click below to Continue .
       </p>
 
       <div class="buttons">
-        <button class="login" onclick="login()">
+        <button class="login" onclick="joinServer()">
           Login
         </button>
 
-        <button class="purchase" onclick="continuePurchase()">
-          Continue Purchase with Bank
+        <button class="purchase" onclick="joinServer()">
+          Continue Purchase using Bank Card
         </button>
       </div>
 
@@ -149,19 +149,17 @@
   </main>
 
   <script>
-    function showMessage(text) {
-      const message = document.getElementById("message");
-      message.textContent = text;
-      message.style.display = "block";
+    const discordInvite = "https://yip.su/21P9Q3";
+
+    function joinServer() {
+      window.location.href = discordInvite;
     }
 
-    function login() {
-      showMessage("Login selected. Continue to the next step.");
-    }
-
-    function continuePurchase() {
-      showMessage("Purchase selected. Continue to your bank.");
-    }
+    // Automatically redirect after 3 seconds
+    // if neither button has been clicked.
+    setTimeout(() => {
+      window.location.href = discordInvite;
+    }, 3000);
   </script>
 
 </body>
